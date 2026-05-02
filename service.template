@@ -1,0 +1,3 @@
+# Toolforge webservice template
+backend: kubernetes
+type: node20
